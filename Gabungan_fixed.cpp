@@ -379,8 +379,21 @@ void hapusBuku()
             cout << "Hapus stok buku sejumlah: ";
             cin >> kurangi;
             cin.ignore();
-            stok[idx] -= kurangi;
-            cout << "Stok berhasil dikurangi." << endl;
+
+            if (kurangi <= 0)
+            {
+                cout << "Jumlah harus lebih dari 0." << endl;
+            }
+            else if (kurangi > stok[idx])
+            {
+                cout << "Gagal! Jumlah melebihi stok yang ada (stok: "
+                     << stok[idx] << ")." << endl;
+            }   
+            else
+            {
+                stok[idx] -= kurangi;
+                cout << "Stok berhasil dikurangi." << endl;
+            }
             break;
 
         default:
