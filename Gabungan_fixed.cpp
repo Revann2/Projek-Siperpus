@@ -676,8 +676,7 @@ void menuPengunjung()
     cout << "[2] Tampilkan Semua Buku yang Tersedia" << endl;
     cout << "[3] Aturan Perpustakaan" << endl;
     cout << "[4] Peminjaman Buku" << endl;
-    cout << "[5] Kembali ke Menu Login" << endl;
-    cout << "[6] Keluar dari Program" << endl;
+    cout << "[5] Keluar dari Program" << endl;
     cout << "Silahkan pilih menu: ";
 }
 void pengunjung()
@@ -705,14 +704,12 @@ void pengunjung()
             pinjamBuku();
             break;
         case 5:
-            break;
-        case 6:
             selesai = true;
             break;
         default:
             cout << "Pilihan tidak valid." << endl;
         }
-    } while (pilih != 5 && pilih != 6);
+    } while (pilih != 5);
 }
 
 // ---------- MAIN ----------
