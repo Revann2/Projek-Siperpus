@@ -168,6 +168,10 @@ void aturanPerpustakaan()
     cout << "===========================" << endl;
     cout << "1. Dilarang berisik dan membuat kegaduhan di perpustakaan." << endl;
     cout << "2. Dilarang mengotori perpustakaan." << endl;
+    cout << "3. Maksimal peminjaman buku adalah 7 buku per NIM." << endl;
+    cout << "4. Buku yang di pinjam harus di kembalikan maksimal 7 hari setelah tanggal peminjaman." << endl;
+    cout << "5. Dilarang meminjam buku yang sama sebelum mengembalikan buku sebelumnya" << endl;
+    cout << "6. Dilarang merusak buku dan fasilitas perpustakaan." << endl;
 }
 
 void rekapPeminjaman()
