@@ -95,7 +95,7 @@ void cariBuku()
     string kata = "";
     bool valid = true;
 
-    cout << "[1] Kode buku\n[2] Judul buku\n[3] Penulis buku\n[4] Tahun terbit" << endl;
+    cout << "[1] Kode buku\n[2] Judul buku\n[3] Penulis buku\n[4] Tahun terbit\n[0] Kembali ke menu" << endl;
     cout << "Cari buku berdasarkan: ";
     cin >> pilih;
     cin.ignore();
@@ -118,6 +118,10 @@ void cariBuku()
         cout << "Masukkan tahun terbit: ";
         cin >> thn;
         cin.ignore();
+        break;
+    case 0:
+        cout << "Berhasil kembali ke menu." << endl;
+        valid = false;
         break;
     default:
         cout << "Pilihan tidak valid." << endl;
@@ -676,7 +680,7 @@ void menuPengunjung()
     cout << "[2] Tampilkan Semua Buku yang Tersedia" << endl;
     cout << "[3] Aturan Perpustakaan" << endl;
     cout << "[4] Peminjaman Buku" << endl;
-    cout << "[5] Keluar dari Program" << endl;
+    cout << "[5] Kembali ke menu Login" << endl;
     cout << "Silahkan pilih menu: ";
 }
 void pengunjung()
@@ -704,7 +708,6 @@ void pengunjung()
             pinjamBuku();
             break;
         case 5:
-            selesai = true;
             break;
         default:
             cout << "Pilihan tidak valid." << endl;
